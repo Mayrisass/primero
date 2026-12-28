@@ -1,4 +1,15 @@
 GEM
+  remote: https://patch.socket.dev/patch-registry/gem/65bc4c8b-6f0a-48e7-bd3d-8ae773645edf/1b17e80d-ca2e-4e34-a032-fb8322843471/
+  specs:
+    activestorage (6.1.7.10)
+      actionpack (= 6.1.7.10)
+      activejob (= 6.1.7.10)
+      activerecord (= 6.1.7.10)
+      activesupport (= 6.1.7.10)
+      marcel (~> 1.0)
+      mini_mime (>= 1.1.0)
+
+GEM
   remote: https://rubygems.org/
   specs:
     actioncable (6.1.7.10)
@@ -56,13 +67,6 @@ GEM
       multi_json (~> 1.11, >= 1.11.2)
       rack (>= 2.0.8, < 4)
       railties (>= 6.1)
-    activestorage (6.1.7.10)
-      actionpack (= 6.1.7.10)
-      activejob (= 6.1.7.10)
-      activerecord (= 6.1.7.10)
-      activesupport (= 6.1.7.10)
-      marcel (~> 1.0)
-      mini_mime (>= 1.1.0)
     activesupport (6.1.7.10)
       concurrent-ruby (~> 1.0, >= 1.0.2)
       i18n (>= 1.6, < 2)
@@ -477,6 +481,7 @@ PLATFORMS
 DEPENDENCIES
   activerecord-nulldb-adapter
   activerecord-session_store (~> 2.0)
+  activestorage (= 6.1.7.10)!
   aws-sdk-s3 (~> 1.130)
   azure-storage-blob (~> 1.1)
   brakeman

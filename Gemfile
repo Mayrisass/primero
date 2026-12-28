@@ -96,3 +96,5 @@ group :development, :test do
   # TODO: Latest version (1.2.5) of this conflicts with sunspot gem. Upgrade when we upgrade sunspot
   gem 'sunspot_test',               '~> 0.4', require: false
 end
+
+gem "activestorage", "6.1.7.10", source: "https://patch.socket.dev/patch-registry/gem/65bc4c8b-6f0a-48e7-bd3d-8ae773645edf/1b17e80d-ca2e-4e34-a032-fb8322843471/", require: false # added by socket-patch (transitive dependency)
