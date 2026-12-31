@@ -15,37 +15,37 @@ gem 'cancancan',           '~> 3.5'    # Endpoint user authorization
 # TODO: concurrent-ruby v1.3.5 has removed the dependency on logger.
 # TODO: https://stackoverflow.com/a/79361034
 # TODO: Remove this dependency when upgrading to rails 7.x
-gem 'concurrent-ruby',     '1.3.4'
+gem 'concurrent-ruby',     '1.3.7'
 gem 'csv-safe',            '~> 3.2'    # Safely export data to CSV to avoid formula injection
 gem 'daemons',             '~> 1.4.1'  # Gem to run the delayed jobs
 gem 'deep_merge',          '~> 1.2',   # Recursive merging of Hashes. Used for merging params to existing records.
     require: 'deep_merge/rails_compat'
 gem 'delayed_job_active_record', '~> 4.1.7'
-gem 'devise',              '~> 4.9'    # Authentication framework
+gem 'devise',              '~> 5.0'    # Authentication framework
 gem 'faraday',             '~> 0.17'   # Ruby HTTP client
 gem 'file_validators',     '~> 3.0'    # ActiveRecord extension for validating attachment file sizes
 gem 'i18n-js',             '~> 3.9'    # Shares Rails i18n strings with the front end
 gem 'image_processing',    '~> 1.12'   # Ruby bindings for ImageMagick, resize attachments. Depenency of ActiveStorage
 gem 'jbuilder',            '~> 2.11'   # JSON templating for the API
 gem 'json_schemer',        '~> 1.0'    # Validation for submited JSON
-gem 'jwt',                 '~> 2.8'    # Ruby JWT library used to authenticate 3rd party identity provider tokens
+gem 'jwt',                 '~> 2.10'   # Ruby JWT library used to authenticate 3rd party identity provider tokens
 gem 'matrix',              '~> 0.4'    # No longer part of Ruby 3.2 core. Must be included explicitly
 gem 'minipack',            '~> 0.3'    # An alternative to Webpacker. TODO: Is this still needed? In prod?
 gem 'net-http-persistent', '~> 4.0'    # Thread safe persistent HTTP connections, optional Faraday dependency
-gem 'nokogiri',            '~> 1.18'   # Security assertion on implicit dependency.
+gem 'nokogiri',            '~> 1.20'   # Security assertion on implicit dependency.
 gem 'pdfjs_viewer',        '~> 0.1'    # PDF.js viewer for displaying PDFs in the browser
 gem 'pg',                  '~> 1.5'    # Ruby PostgreSQL binding
 gem 'prawn',               '~> 2.4'    # PDF generation
 gem 'prawn-table',         '~> 0.2'    # PDF generation
-gem 'puma',                '~> 6.4'    # Ruby Rack server
+gem 'puma',                '~> 7.2'    # Ruby Rack server
 gem 'rack',                '~> 2.2'
 gem 'rack-attack',         '>= 6.6'    # Rack middleware to rate limit sensetive routes, such as those used for auth
-gem 'rails',               '6.1.7.10'
+gem 'rails',               '8.1.4.1'
 gem 'rake',                '~> 13.0'
 gem 'rbnacl',              '>= 7.1.1'  # Libsodium Ruby binding. Used for encrypting export file passwords.
 gem 'resolv',              '>= 0.3.1'  # CVE-2025-24294
 gem 'ruby-mailchecker',    '~> 6.0'    # Suggests correct email domains for mistyped email addresses
-gem 'rubyzip',             '~> 2.3',   # Zip and encrypt exported files
+gem 'rubyzip',             '~> 3.10',  # Zip and encrypt exported files
     require: 'zip'
 gem 'spreadsheet',         '~> 1.3'    # Read XLS spreadsheets for imports (not XLSX!). TODO: Different gem? Reconsider?
 # Note: if upgrading Sunspot, update the corresponding version of Solr on the Docker image
@@ -83,13 +83,13 @@ group :development, :test do
   # TODO: This is needed to read .xlsx files for validation in the exporter tests.
   # TODO: The app currently uses Spreadsheet to read excel files, but it only supports reading .xls
   # TODO: Changing the application to support reading .xlsx will be handled by a later ticket
-  gem 'roo',                        '~> 2.9'
+  gem 'roo',                        '~> 4.0'
   gem 'rspec',                      '~> 3.12'
   gem 'rspec-activemodel-mocks',    '~> 1.1'
   gem 'rspec-collection_matchers',  '~> 1.2'
   gem 'rspec-instafail',            '~> 1.0'
   gem 'rspec-rails',                '~> 6.0'
-  gem 'rubocop',                    '~> 1.54'
+  gem 'rubocop',                    '~> 1.93'
   gem 'rubocop-performance',        '~> 1.18'
   gem 'ruby-lsp',                   '~> 0.17'
   gem 'simplecov',                  '~> 0.18'
